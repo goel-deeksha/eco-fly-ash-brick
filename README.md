@@ -5,7 +5,8 @@ Responsive static website for Eco Fly Ash Brick, built with HTML, CSS and vanill
 ## Vercel deployment
 - Framework preset: **Other**
 - Build command: leave blank
-- Output directory: `.- Deploy from the repository root.
+- Output directory: `.`
+- Deploy from the repository root.
 
 ## Assets
 The banner and logo in `index.html` currently reference the exact Facebook-hosted image URLs supplied for this project. If Facebook expires those CDN URLs, upload the originals to `assets/` and update the image paths.
